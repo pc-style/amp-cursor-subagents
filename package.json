@@ -1,0 +1,23 @@
+{
+  "name": "amp-cursor-sdk-subagents",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Amp plugin that routes Task subagents through local Cursor SDK composer-2.5 agents.",
+  "scripts": {
+    "check": "bun --check plugins/cursor-composer-subagents.ts"
+  },
+  "keywords": [
+    "amp",
+    "amp-plugin",
+    "cursor",
+    "cursor-sdk",
+    "subagents",
+    "composer-2.5"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@cursor/sdk": "^1.0.13"
+  },
+  "devDependencies": {}
+}
