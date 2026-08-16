@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": false,
   "type": "module",
-  "description": "Amp plugin that routes Task subagents through local Cursor SDK composer-2.5 agents.",
+  "description": "Experimental Amp plugin that redirects Task calls to local Cursor SDK agents.",
   "scripts": {
     "check": "bun --check plugins/cursor-composer-subagents.ts"
   },
